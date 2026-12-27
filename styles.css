@@ -190,3 +190,13 @@ body{min-height:100vh;display:flex;flex-direction:column}main{flex:1}.topbar{hei
 @media(max-width:1200px){.organizer-band{grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.organizer-label{grid-column:1/-1;flex-direction:row;justify-content:space-between}.organizer-mini .portrait{width:73px;height:86px}.organizer-mini h3{font-size:15px}.organizer-mini p{font-size:12px}}
 @media(max-width:760px){.tpc-lead-grid{grid-template-columns:1fr}}
 @media(max-width:570px){.organizer-band{grid-template-columns:1fr}.organizer-label{grid-column:auto}.organizer-mini .portrait{width:75px;height:88px}.organizer-mini h3{font-size:16px}}
+
+/* Extended workshop deadlines: original dates remain visible and struck through. */
+.date-change{margin-top:8px;font-size:12px;line-height:1.55;color:#8a8e97}
+.date-change del,.date-old del,.date-old{color:#8e949e;text-decoration-color:#8e949e;text-decoration-thickness:1.5px}
+.date-extended{display:inline-block;color:#3059e9;font-size:11px;font-weight:750;letter-spacing:.015em;white-space:nowrap}
+.date-new{color:#242b36;font-weight:750}
+.formal-cfp-dates .date-old{font-size:12px;font-weight:400;white-space:nowrap}
+.formal-cfp-dates .date-new{white-space:nowrap}
+.formal-cfp-dates .date-extended{margin-left:4px}
+@media(max-width:700px){.formal-cfp-dates .date-old,.formal-cfp-dates .date-new,.formal-cfp-dates .date-extended{display:block;white-space:normal;margin:3px 0}.date-change{font-size:11px}}
