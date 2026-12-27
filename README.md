@@ -23,9 +23,9 @@ A lightweight multi-page static website, using a shared `styles.css`, with no bu
 
 **Full papers only; maximum 7 pages.** No demo or short-paper tracks.
 
-Submission deadline: **3 January 2027**  
-Notification: **18 January 2027**  
-Camera-ready: **7 February 2027**
+Submission deadline: **11 January 2027 (extended; previously 3 January 2027)**  
+Notification: **31 January 2027 (extended; previously 18 January 2027)**  
+Camera-ready: **15 February 2027 (extended; previously 7 February 2027)**
 
 **EDAS submission link:** https://edas.info/newPaper.php?c=35870&track=140815
 
